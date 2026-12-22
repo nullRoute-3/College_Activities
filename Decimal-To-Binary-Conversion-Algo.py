@@ -1,5 +1,5 @@
 #global variables
-x = int(input("Enter a number:"))
+x = int(input("Convert to binary: "))
 p = 0
 is_neg = False
 result = ""
